@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/qdrant_store/
+data/chunks.jsonl
+data/cache.json

@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pytest
+httpx
+numpy
+scikit-learn
+sentence-transformers
+faiss-cpu
+qdrant-client
+pymupdf
+python-docx
+tiktoken
+langchain-text-splitters
+matplotlib

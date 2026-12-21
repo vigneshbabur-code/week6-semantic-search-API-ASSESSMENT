@@ -1,0 +1,2 @@
+# Runbook
+Check PgBouncer pool saturation before scaling replicas. Inspect slow queries with EXPLAIN ANALYZE.
